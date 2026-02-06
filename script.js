@@ -1,6 +1,6 @@
 // 🌹 Rose Day start date (LOCAL TIME SAFE)
 // Example: Feb 7, 2026
-const startDate = new Date(2026, 1, 3);
+const startDate = new Date(2026, 1, 7);
 
 const messages = {
   1: " 🌹 Now I know your favorite flower, so next time whenever we meet (soon enough), I will get baby pink rose to pick you up or drop you off. I don't know why there is nothing in between😆. Jokes aside, I realised you are just as a rose, beautiful as ever, but protecting yourself with thorns and I dont want to pluck you out of your garden but I would like to water it more.",
@@ -50,3 +50,4 @@ document.querySelectorAll(".letter").forEach(letter => {
       openModal(`⏳ This letter unlocks on ${unlockDate.toDateString()}`);
   }
 });
+
